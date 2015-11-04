@@ -1,0 +1,41 @@
+####class BigUnsigned
+#####Method:
+== Constructors ==
+
+```cpp
+/* Zero Constructor */
+BigUnsigned()
+
+/* Copy Constructor */
+BigUnsigned(const BigUnsigned &)
+
+/* Constructor that copies from a given array of blocks */
+BigUnsigned(const Blk *b, Index blen)
+
+/* Constructors from primitive integer types */
+BigUnsigned(unsigned long  x);
+BigUnsigned(         long  x);
+BigUnsigned(Unsigned int   x);
+BigUnsigned(         int   x);
+BigUnsigned(Unsigned short x);
+BigUnsigned(         short x);
+```
+== Converters to primitive integer types ==
+```cpp
+unsigned long  toUnsignedLong () const;
+long           toLong         () const;
+unsigned int   toUnsignedInt  () const;
+int            toInt          () const;
+unsigned short toUnsignedShort() const;
+short          toShort        () const;
+```
+
+== Comarisons ==
+```cpp
+CmpRes compareTo(const BingUnsigned &) const;
+```
+
+== Copy-less operations==
+```cpp
+/* Arguments are read-only operands, result is saved in *this */
+void add (const BIgUnsigned&, const BigUnsigned&);
