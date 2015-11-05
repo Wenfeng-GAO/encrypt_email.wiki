@@ -43,3 +43,15 @@ CmpRes compareTo(const BingUnsigned &) const;
 /* Arguments are read-only operands, result is saved in *this */
 void add (const BIgUnsigned&, const BigUnsigned&);
 ```
+
+**Operators**
+```cpp
+/* Assignment operator */
+void operator=(const BigUnsigned &);
+```
+
+**Others**
+```cpp
+/* The number is zero if and only if its length is zero */
+bool isZero() const;
+```
