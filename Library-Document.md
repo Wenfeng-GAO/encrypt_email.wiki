@@ -41,13 +41,22 @@ CmpRes compareTo(const BingUnsigned &) const;
 **Copy-less operations**
 ```cpp
 /* Arguments are read-only operands, result is saved in *this */
-void add (const BIgUnsigned&, const BigUnsigned&);
+void add     (const BigUnsigned &, const BigUnsigned &);
+void subtract(const BigUnsigned &, const BigUnsigned &);
 ```
 
 **Operators**
 ```cpp
 /* Assignment operator */
 void operator=(const BigUnsigned &);
+
+/* Ordinary comparison operators */
+bool operator==(const BigUnsigned &) const;
+bool operator!=(const BigUnsigned &) const;
+bool operator< (const BigUnsigned &) const;
+bool operator<=(const BigUnsigned &) const;
+bool operator> (const BigUnsigned &) const;
+bool operator>=(const BigUnsigned &) const;
 ```
 
 **Others**
