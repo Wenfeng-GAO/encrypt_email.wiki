@@ -1,7 +1,10 @@
-####class BigUnsigned
-#####Method:
-== Constructors ==
-
+## class BigUnsigned
+### Properties:
+```cpp
+enum CmpRes {less = -1, equal = 0, greater = 1)
+```
+### Methods:
+**Constructors**
 ```cpp
 /* Zero Constructor */
 BigUnsigned()
@@ -20,7 +23,7 @@ BigUnsigned(         int   x);
 BigUnsigned(Unsigned short x);
 BigUnsigned(         short x);
 ```
-== Converters to primitive integer types ==
+**Converters to primitive integer types**
 ```cpp
 unsigned long  toUnsignedLong () const;
 long           toLong         () const;
@@ -30,12 +33,13 @@ unsigned short toUnsignedShort() const;
 short          toShort        () const;
 ```
 
-== Comarisons ==
+**Comparisons**
 ```cpp
 CmpRes compareTo(const BingUnsigned &) const;
 ```
 
-== Copy-less operations==
+**Copy-less operations**
 ```cpp
 /* Arguments are read-only operands, result is saved in *this */
 void add (const BIgUnsigned&, const BigUnsigned&);
+```
